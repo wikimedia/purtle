@@ -37,7 +37,7 @@
 		"ockcyp/covers-validator": "1.7.0",
 		"php-parallel-lint/php-console-highlighter": "1.0.0",
 		"php-parallel-lint/php-parallel-lint": "1.4.0",
-		"phpmd/phpmd": "~2.3",
+		"phpmd/phpmd": "~3.0",
 		"phpunit/phpunit": "10.5.63"
 	},
 	"autoload": {
@@ -67,7 +67,7 @@
 		],
 		"cs": [
 			"phpcs -p -s",
-			"phpmd src/ text phpmd.xml"
+			"phpmd analyze src/ --format text --ruleset phpmd.xml"
 		],
 		"ci": [
 			"@cs",
